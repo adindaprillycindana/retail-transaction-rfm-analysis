@@ -40,6 +40,8 @@ The final goal is to provide actionable insights and recommendations for improvi
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF?style=for-the-badge&logo=seaborn&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
+![Google Looker Studio](https://img.shields.io/badge/Google%20Looker%20Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
 
 ---
 
@@ -49,5 +51,10 @@ The final goal is to provide actionable insights and recommendations for improvi
 - Recommendations for targeted marketing strategies
 
 ---
+## Dashboard
+
+You can explore the interactive dashboard here:  
+👉 [View RFM Analysis Dashboard on Google Looker Studio](https://lookerstudio.google.com/s/olzNTrSIOgs)
+
 
 
